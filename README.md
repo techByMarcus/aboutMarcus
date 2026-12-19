@@ -1,10 +1,10 @@
 # Marcus Albright | Professional Portfolio
 
-**Financial Services · Sales & Client Relationships · Business Operations · Technology & Risk**
+**Cybersecurity · Security Investigations · Risk Assessment · Regulated Financial Services**
 
 **[View my professional portfolio →](https://techbymarcus.github.io/aboutMarcus/)**
 
-Experienced in mortgage lending, consultative sales, customer service, business development, independent real estate investing, operational leadership, and practical technology projects. I maintain ongoing business activity and welcome conversations about forward-thinking opportunities in lending, finance, automation, and technology.
+Bringing 20+ years of experience in regulated financial services, client operations, sensitive-document handling and risk-focused decision-making to cybersecurity and technology. My portfolio highlights hands-on security investigations, network-defense labs, Python tooling and a structured financial-services risk assessment.
 
 ## Review selected public work
 
@@ -16,16 +16,14 @@ Experienced in mortgage lending, consultative sales, customer service, business 
 | **[Authentication Investigation with Video](https://github.com/techByMarcus/real-world-log-investigation)** | Event-pattern assessment, analyst response and video walkthrough |
 | **[Network Defense and Detection Labs](https://github.com/techByMarcus/cybersecurity-labs-EhE-)** | pfSense, Suricata and Splunk lab documentation |
 
-These security investigations are **training projects**, not production SOC employment. The audit script is a limited demonstration tool, not an enterprise security scanner. Business systems and automation projects may have private source code and are described at an appropriate high level on my portfolio.
+These security investigations and technical labs are **training and portfolio projects**, not production SOC employment. The Python audit script is a limited, read-only demonstration tool—not an enterprise security scanner. The authentication case includes a recorded video walkthrough so reviewers can follow the analysis and escalation reasoning.
 
 ## Professional strengths
 
 - **Financial services:** Mortgage programs, investment financing, complex financial documentation, client and referral relationships
 - **Sales and customer experience:** Consultative telephone sales, business development, lead generation, problem resolution, CRM communication
 - **Operations:** Process troubleshooting, coordinating teams and handoffs, documentation and quality review
-- **Technology and learning:** AI-assisted workflow development, CRM automation, testing, cybersecurity labs, and financial-services risk exercises
-
-**Mortgage licensing:** Mortgage Loan Originator, NMLS #1503465 · Loan Factory, Inc., Company NMLS #320841. Individual production data does not necessarily reflect all multistate referral and business-development activities.
+- **Cybersecurity and technology:** Security investigation, log analysis, network-defense labs, Python fundamentals, Git/GitHub Actions, and risk/control assessment
 
 ## Connect
 
