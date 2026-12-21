@@ -11,13 +11,14 @@ Bringing 20+ years of experience in regulated financial services, client operati
 | Project | What you can inspect |
 |---|---|
 | **[Nmap Vulnerability Assessment (video)](https://github.com/techByMarcus/nmap-vulnerability-assessment)** | Lab scan, root-shell backdoor fix, verification re-scan and recorded walkthrough |
+| **Guided Practice Lab: MS17-010 (video on portfolio)** | University of Tennessee, Knoxville Cybersecurity Certificate practice lab: Nmap scan, provided Metasploit module, flag files |
 | **[Python Security Audit Tool](https://github.com/techByMarcus/security-audit-tool)** | Read-only checks, example findings, source, unit tests and CI |
 | **[Financial-Services Risk Assessment](https://github.com/techByMarcus/grc-risk-assessment-financial-services)** | Fictional lender risk register, controls gap analysis and executive summary |
 | **[SOC Investigation Case Studies](https://github.com/techByMarcus/soc-analyst-portfolio)** | Brute-force, unusual-login, and phishing training investigations |
-| **[Authentication Investigation with Video](https://github.com/techByMarcus/real-world-log-investigation)** | Event-pattern assessment, analyst response and video walkthrough |
+| **[Suspicious Login Case Study](https://github.com/techByMarcus/real-world-log-investigation)** | Written training case study: event-pattern assessment and escalation decision |
 | **[Network Defense and Detection Labs](https://github.com/techByMarcus/cybersecurity-labs-EhE-)** | pfSense, Suricata and Splunk lab documentation |
 
-These security investigations and technical labs are **training and portfolio projects**, not production SOC employment. The Python audit script is a limited, read-only demonstration tool—not an enterprise security scanner. The authentication case includes a recorded video walkthrough so reviewers can follow the analysis and escalation reasoning.
+These security investigations and technical labs are **training and portfolio projects**, not production SOC employment. The Python audit script is a limited, read-only demonstration tool—not an enterprise security scanner. The Nmap vulnerability assessment includes a recorded video walkthrough of the full lab session.
 
 ## Professional strengths
 
