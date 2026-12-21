@@ -10,6 +10,7 @@ Bringing 20+ years of experience in regulated financial services, client operati
 
 | Project | What you can inspect |
 |---|---|
+| **[Nmap Vulnerability Assessment (video)](https://github.com/techByMarcus/nmap-vulnerability-assessment)** | Lab scan, root-shell backdoor fix, verification re-scan and recorded walkthrough |
 | **[Python Security Audit Tool](https://github.com/techByMarcus/security-audit-tool)** | Read-only checks, example findings, source, unit tests and CI |
 | **[Financial-Services Risk Assessment](https://github.com/techByMarcus/grc-risk-assessment-financial-services)** | Fictional lender risk register, controls gap analysis and executive summary |
 | **[SOC Investigation Case Studies](https://github.com/techByMarcus/soc-analyst-portfolio)** | Brute-force, unusual-login, and phishing training investigations |
