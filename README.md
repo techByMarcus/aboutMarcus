@@ -4,7 +4,7 @@
 
 **[View my professional portfolio →](https://techbymarcus.github.io/aboutMarcus/)**
 
-Bringing 20+ years of experience in regulated financial services, client operations, sensitive-document handling and risk-focused decision-making to cybersecurity and technology. My portfolio highlights hands-on security investigations, network-defense labs, Python tooling and a structured financial-services risk assessment.
+Bringing 20+ years of experience in regulated financial services, client operations, sensitive-document handling and risk-focused decision-making to cybersecurity and technology. My portfolio highlights hands-on security investigations, a recorded vulnerability assessment, Python tooling and a structured financial-services risk assessment.
 
 ## Review selected public work
 
@@ -15,7 +15,6 @@ Bringing 20+ years of experience in regulated financial services, client operati
 | **[Python Security Audit Tool](https://github.com/techByMarcus/security-audit-tool)** | Read-only checks, example findings, source, unit tests and CI |
 | **[Financial-Services Risk Assessment](https://github.com/techByMarcus/grc-risk-assessment-financial-services)** | Fictional lender risk register, controls gap analysis and executive summary |
 | **[SOC Investigation Case Studies](https://github.com/techByMarcus/soc-analyst-portfolio)** | Brute-force, unusual-login, and phishing training investigations |
-| **[Network Defense and Detection Labs](https://github.com/techByMarcus/cybersecurity-labs-EhE-)** | pfSense, Suricata and Splunk lab documentation |
 
 These security investigations and technical labs are **training and portfolio projects**, not production SOC employment. The Python audit script is a limited, read-only demonstration tool—not an enterprise security scanner. The Nmap vulnerability assessment includes a recorded video walkthrough of the full lab session.
 
